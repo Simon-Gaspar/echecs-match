@@ -1,89 +1,6 @@
 {
-  "lastUpdate": "2026-11-28T11:08:29.144Z",
+  "lastUpdate": "2026-11-29T11:15:51.045Z",
   "tournaments": [
-    {
-      "id": "74447",
-      "name": "303è Open FIDE Interchess de 3 Rondes (réservé elo fide de 1700 à 2200)",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 48.8566,
-        "lng": 2.3522,
-        "city": "PARIS",
-        "address": "PARIS"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74447",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74449",
-      "name": "304è Open FIDE Interchess de 3 Rondes -1700",
-      "format": "Lent",
-      "eloBracket": "1600-2000",
-      "location": {
-        "lat": 48.8566,
-        "lng": 2.3522,
-        "city": "PARIS",
-        "address": "PARIS"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74449",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74450",
-      "name": "508è Rapide FIDE Interchess -2000 (conseillé aux débutants adultes jeunes et enfants)",
-      "format": "Rapide",
-      "eloBracket": "1600-2000",
-      "location": {
-        "lat": 48.8566,
-        "lng": 2.3522,
-        "city": "PARIS",
-        "address": "PARIS"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74450",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74370",
-      "name": "8e Open Fide de l'Arsenal (-2400)",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 14.6776144,
-        "lng": -60.939021,
-        "city": "LE ROBERT",
-        "address": "LE ROBERT"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 56,
-      "avgElo": 1563,
-      "topPlayerElo": 1993,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74370",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "73044",
-      "name": "Championnat d'automne Annecy 2026 r5-7",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.8992,
-        "lng": 6.1293,
-        "city": "ANNECY",
-        "address": "ANNECY"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73044",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
     {
       "id": "74455",
       "name": "305è Open FIDE Interchess de 3 Rondes -1800",
@@ -144,8 +61,8 @@
         "address": "GRENOBLE"
       },
       "hasPlayersList": true,
-      "registeredCount": 20,
-      "avgElo": 1670,
+      "registeredCount": 27,
+      "avgElo": 1643,
       "topPlayerElo": 2351,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72937",
       "date": "2026-12-02",
@@ -834,8 +751,8 @@
         "address": "CAMBRAI"
       },
       "hasPlayersList": true,
-      "registeredCount": 55,
-      "avgElo": 1659,
+      "registeredCount": 56,
+      "avgElo": 1654,
       "topPlayerElo": 2009,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72754",
       "date": "2026-12-18",
@@ -853,6 +770,7 @@
         "address": "AGNEAUX"
       },
       "hasPlayersList": true,
+      "registeredCount": 2,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74306",
       "date": "2026-12-19",
       "isInternal": false
@@ -926,8 +844,8 @@
         "address": "VANDOEUVRE LES NANCY"
       },
       "hasPlayersList": true,
-      "registeredCount": 66,
-      "avgElo": 2240,
+      "registeredCount": 69,
+      "avgElo": 2241,
       "topPlayerElo": 2586,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73522",
       "date": "2026-12-19",
@@ -945,8 +863,8 @@
         "address": "VANDOEUVRE LES NANCY"
       },
       "hasPlayersList": true,
-      "registeredCount": 62,
-      "avgElo": 1813,
+      "registeredCount": 64,
+      "avgElo": 1815,
       "topPlayerElo": 2043,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73523",
       "date": "2026-12-19",
@@ -1081,7 +999,10 @@
         "city": "SUCE SUR ERDRE",
         "address": "SUCE SUR ERDRE"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 33,
+      "avgElo": 1711,
+      "topPlayerElo": 2101,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73031",
       "date": "2026-12-19",
       "isInternal": false,
@@ -1090,19 +1011,22 @@
           "name": "9ème Open FIDE de Sucé-sur-Erdre - Open A",
           "eloBracket": "Toutes catégories",
           "format": "Lent",
-          "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73031"
+          "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73031",
+          "registeredCount": 9
         },
         {
           "name": "9ème Open FIDE de Sucé-sur-Erdre - Open B",
           "eloBracket": "Toutes catégories",
           "format": "Lent",
-          "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73032"
+          "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73032",
+          "registeredCount": 10
         },
         {
           "name": "9ème Open FIDE de Sucé-sur-Erdre - Open C",
           "eloBracket": "Toutes catégories",
           "format": "Lent",
-          "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73033"
+          "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73033",
+          "registeredCount": 14
         }
       ]
     },
@@ -1117,7 +1041,10 @@
         "city": "SUCE SUR ERDRE",
         "address": "SUCE SUR ERDRE"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 5,
+      "avgElo": 1350,
+      "topPlayerElo": 1503,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73034",
       "date": "2026-12-19",
       "isInternal": false
@@ -1293,8 +1220,8 @@
         "address": "RUEIL MALMAISON"
       },
       "hasPlayersList": true,
-      "registeredCount": 34,
-      "avgElo": 1611,
+      "registeredCount": 41,
+      "avgElo": 1626,
       "topPlayerElo": 1990,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73638",
       "date": "2026-12-20",
@@ -1312,8 +1239,8 @@
         "address": "TOULON"
       },
       "hasPlayersList": true,
-      "registeredCount": 18,
-      "avgElo": 1542,
+      "registeredCount": 22,
+      "avgElo": 1547,
       "topPlayerElo": 1789,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74224",
       "date": "2026-12-20",
@@ -1401,7 +1328,7 @@
         "address": "BOIS COLOMBES"
       },
       "hasPlayersList": true,
-      "registeredCount": 483,
+      "registeredCount": 501,
       "avgElo": 1835,
       "topPlayerElo": 2507,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72786",
@@ -1413,28 +1340,28 @@
           "eloBracket": "Toutes catégories",
           "format": "Lent",
           "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72786",
-          "registeredCount": 83
+          "registeredCount": 85
         },
         {
           "name": "23e Bois-Colombes Chess Master - Open B",
           "eloBracket": "Toutes catégories",
           "format": "Lent",
           "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72787",
-          "registeredCount": 125
+          "registeredCount": 129
         },
         {
           "name": "23e Bois-Colombes Chess Master - Open C",
           "eloBracket": "Toutes catégories",
           "format": "Lent",
           "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72788",
-          "registeredCount": 143
+          "registeredCount": 149
         },
         {
           "name": "23e Bois-Colombes Chess Master - Open D",
           "eloBracket": "Toutes catégories",
           "format": "Lent",
           "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72789",
-          "registeredCount": 132
+          "registeredCount": 138
         }
       ]
     },
@@ -1450,8 +1377,8 @@
         "address": "MONT DE MARSAN"
       },
       "hasPlayersList": true,
-      "registeredCount": 87,
-      "avgElo": 1773,
+      "registeredCount": 91,
+      "avgElo": 1769,
       "topPlayerElo": 2558,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=71327",
       "date": "2026-12-26",
@@ -2419,8 +2346,8 @@
         "address": "CAPPELLE LA GRANDE"
       },
       "hasPlayersList": true,
-      "registeredCount": 89,
-      "avgElo": 1824,
+      "registeredCount": 91,
+      "avgElo": 1825,
       "topPlayerElo": 2531,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72177",
       "date": "2026-02-27",
@@ -2438,6 +2365,7 @@
         "address": "SAINT AIGNAN"
       },
       "hasPlayersList": true,
+      "registeredCount": 3,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73625",
       "date": "2026-02-27",
       "isInternal": false
@@ -2454,8 +2382,8 @@
         "address": "CAVAILLON"
       },
       "hasPlayersList": true,
-      "registeredCount": 16,
-      "avgElo": 1551,
+      "registeredCount": 17,
+      "avgElo": 1535,
       "topPlayerElo": 1865,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74637",
       "date": "2026-03-02",
@@ -2473,8 +2401,8 @@
         "address": "CAVAILLON"
       },
       "hasPlayersList": true,
-      "registeredCount": 13,
-      "avgElo": 1672,
+      "registeredCount": 15,
+      "avgElo": 1651,
       "topPlayerElo": 1985,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74638",
       "date": "2026-03-02",
@@ -2492,8 +2420,8 @@
         "address": "CAVAILLON"
       },
       "hasPlayersList": true,
-      "registeredCount": 8,
-      "avgElo": 1697,
+      "registeredCount": 10,
+      "avgElo": 1739,
       "topPlayerElo": 2051,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74639",
       "date": "2026-03-02",
@@ -2511,7 +2439,7 @@
         "address": "CAVAILLON"
       },
       "hasPlayersList": true,
-      "registeredCount": 2,
+      "registeredCount": 3,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74640",
       "date": "2026-03-02",
       "isInternal": false
@@ -3611,206 +3539,6 @@
       "isInternal": false
     },
     {
-      "id": "74373",
-      "name": "1er Echecs et Mouettes saison 3",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.645335,
-        "lng": -1.0623397,
-        "city": "VAUX SUR MER",
-        "address": "VAUX SUR MER"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 26,
-      "avgElo": 1495,
-      "topPlayerElo": 1991,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74373",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "72704",
-      "name": "1er Rapide FIDE de la MJC de Castelnau - Centre André Malraux",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 43.6393171,
-        "lng": 3.9133311,
-        "city": "CASTELNAU LE LEZ",
-        "address": "CASTELNAU LE LEZ"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 72,
-      "avgElo": 1662,
-      "topPlayerElo": 2599,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72704",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74239",
-      "name": "1er tournoi rapide jeunes du CES",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.4401467,
-        "lng": 4.3873058,
-        "city": "SAINT ETIENNE",
-        "address": "SAINT ETIENNE"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 113,
-      "avgElo": 1251,
-      "topPlayerElo": 2327,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74239",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74563",
-      "name": "Championnat régional universitaire (Bordeaux-Limoges-Poitiers)",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.8354243,
-        "lng": 1.2644847,
-        "city": "LIMOGES",
-        "address": "LIMOGES"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74563",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74036",
-      "name": "RAPIDASPOM 2026-11-28",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 44.8378,
-        "lng": -0.5792,
-        "city": "BORDEAUX",
-        "address": "BORDEAUX"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 22,
-      "avgElo": 1626,
-      "topPlayerElo": 2223,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74036",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74542",
-      "name": "Rapide mensuel du CEIT novembre 2026",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 43.6044638,
-        "lng": 1.4442433,
-        "city": "TOULOUSE",
-        "address": "TOULOUSE"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74542",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74153",
-      "name": "Rapide Riviera Chess Club 28-11-2026",
-      "format": "Rapide",
-      "eloBracket": "1600-2000",
-      "location": {
-        "lat": 43.7009358,
-        "lng": 7.2683912,
-        "city": "NICE",
-        "address": "NICE"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74153",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74568",
-      "name": "Tournoi Permanent Lille Métropole A Phase 1",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.750265,
-        "lng": 3.1525826,
-        "city": "NEUVILLE EN FERRAIN",
-        "address": "NEUVILLE EN FERRAIN"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 84,
-      "avgElo": 1412,
-      "topPlayerElo": 1657,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74568",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74567",
-      "name": "Tournoi Permanent Lille Métropole B Phase 1",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.750265,
-        "lng": 3.1525826,
-        "city": "NEUVILLE EN FERRAIN",
-        "address": "NEUVILLE EN FERRAIN"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 68,
-      "avgElo": 1079,
-      "topPlayerElo": 1429,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74567",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74329",
-      "name": "TPLJ 2026-2027 - Phase 1 - Tournoi A (-1700)",
-      "format": "Rapide",
-      "eloBracket": "1600-2000",
-      "location": {
-        "lat": 50.9809,
-        "lng": 2.04198,
-        "city": "OYE PLAGE",
-        "address": "OYE PLAGE"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 11,
-      "avgElo": 1509,
-      "topPlayerElo": 1690,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74329",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
-      "id": "74323",
-      "name": "TPLJ 2026-2027 - Phase 1 - Tournoi B (-1400)",
-      "format": "Rapide",
-      "eloBracket": "1600-2000",
-      "location": {
-        "lat": 50.9809,
-        "lng": 2.04198,
-        "city": "OYE PLAGE",
-        "address": "OYE PLAGE"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 21,
-      "avgElo": 1189,
-      "topPlayerElo": 1399,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74323",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
       "id": "74412",
       "name": "2eme Rapide Amiral du mardi à Marseille",
       "format": "Rapide",
@@ -3905,8 +3633,8 @@
         "address": "BERRE L'ETANG"
       },
       "hasPlayersList": true,
-      "registeredCount": 38,
-      "avgElo": 1114,
+      "registeredCount": 45,
+      "avgElo": 1106,
       "topPlayerElo": 1578,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74578",
       "date": "2026-12-02",
@@ -4556,7 +4284,8 @@
         "city": "BORDEAUX",
         "address": "BORDEAUX"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 2,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74515",
       "date": "2026-12-06",
       "isInternal": false
@@ -4604,7 +4333,10 @@
         "city": "BRAM",
         "address": "BRAM"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 20,
+      "avgElo": 1366,
+      "topPlayerElo": 1879,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74510",
       "date": "2026-12-06",
       "isInternal": false
@@ -5429,7 +5161,7 @@
       },
       "hasPlayersList": true,
       "registeredCount": 284,
-      "avgElo": 1277,
+      "avgElo": 1278,
       "topPlayerElo": 2138,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74330",
       "date": "2026-12-19",
@@ -5511,6 +5243,9 @@
         "address": "MONTELIMAR"
       },
       "hasPlayersList": true,
+      "registeredCount": 12,
+      "avgElo": 1042,
+      "topPlayerElo": 1504,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72862",
       "date": "2026-12-19",
       "isInternal": false
@@ -5693,8 +5428,8 @@
         "address": "SARCELLES"
       },
       "hasPlayersList": true,
-      "registeredCount": 9,
-      "avgElo": 1632,
+      "registeredCount": 11,
+      "avgElo": 1576,
       "topPlayerElo": 1913,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74530",
       "date": "2026-12-20",
@@ -5943,8 +5678,8 @@
         "address": "PERPIGNAN"
       },
       "hasPlayersList": true,
-      "registeredCount": 9,
-      "avgElo": 1371,
+      "registeredCount": 10,
+      "avgElo": 1375,
       "topPlayerElo": 1438,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74154",
       "date": "2026-12-20",
@@ -5962,8 +5697,8 @@
         "address": "PERPIGNAN"
       },
       "hasPlayersList": true,
-      "registeredCount": 9,
-      "avgElo": 1692,
+      "registeredCount": 10,
+      "avgElo": 1710,
       "topPlayerElo": 1873,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74155",
       "date": "2026-12-20",
@@ -6975,6 +6710,22 @@
       "isInternal": false
     },
     {
+      "id": "74710",
+      "name": "Championnat Départemental Scolaire des Ecoles de la Drôme 2027",
+      "format": "Rapide",
+      "eloBracket": "Toutes catégories",
+      "location": {
+        "lat": 44.9003613,
+        "lng": 5.0187071,
+        "city": "CHABEUIL",
+        "address": "CHABEUIL"
+      },
+      "hasPlayersList": false,
+      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74710",
+      "date": "2026-01-27",
+      "isInternal": false
+    },
+    {
       "id": "74662",
       "name": "Championnat des Pyrénées Orientales des Écoles 2027",
       "format": "Rapide",
@@ -7440,7 +7191,10 @@
         "city": "NANCY",
         "address": "NANCY"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 4,
+      "avgElo": 1825,
+      "topPlayerElo": 2039,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74636",
       "date": "2026-02-21",
       "isInternal": false
@@ -7586,8 +7340,8 @@
         "address": "CAVAILLON"
       },
       "hasPlayersList": true,
-      "registeredCount": 24,
-      "avgElo": 1441,
+      "registeredCount": 29,
+      "avgElo": 1436,
       "topPlayerElo": 1625,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74642",
       "date": "2026-03-04",
@@ -7605,7 +7359,7 @@
         "address": "CAVAILLON"
       },
       "hasPlayersList": true,
-      "registeredCount": 10,
+      "registeredCount": 11,
       "avgElo": 1210,
       "topPlayerElo": 1563,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74641",
@@ -7624,7 +7378,7 @@
         "address": "CAPPELLE LA GRANDE"
       },
       "hasPlayersList": true,
-      "registeredCount": 30,
+      "registeredCount": 31,
       "avgElo": 1779,
       "topPlayerElo": 2558,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72178",
@@ -9052,25 +8806,6 @@
       "isInternal": false
     },
     {
-      "id": "73208",
-      "name": "6ème Blitz de Veigy",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 46.2695471,
-        "lng": 6.2567358,
-        "city": "VEIGY FONCENEX",
-        "address": "VEIGY FONCENEX"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 65,
-      "avgElo": 1519,
-      "topPlayerElo": 2387,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73208",
-      "date": "2026-11-28",
-      "isInternal": false
-    },
-    {
       "id": "74511",
       "name": "Blitz des Primeurs décembre 2026",
       "format": "Blitz",
@@ -10115,411 +9850,6 @@
       "isInternal": false
     },
     {
-      "id": "italy-EtMjAyNi0xMS0yOA",
-      "name": "Op Citta' Di Aosta 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.7348,
-        "lng": 7.31168,
-        "city": "Aosta",
-        "address": "Aosta"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=504639",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-8tMjAyNi0xMS0yOA",
-      "name": "SCACCHI IN BIBLIOTECA",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.6949,
-        "lng": 9.66995,
-        "city": "Bergamo",
-        "address": "Bergamo"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/mFCx56ce",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-YS0yMDI2LTExLTI4",
-      "name": "2° Memorial Alessandro Caresana",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.9028,
-        "lng": 12.4964,
-        "city": "Borgofranco D'ivrea",
-        "address": "Borgofranco D'ivrea"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://www.federscacchi.com/?id=2%C2%B0+Memorial+Alessandro+Caresana&2026-11-28&2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-8tMjAyNi0xMS0yOA",
-      "name": "SCACCO DI DONNA - 1° open rapid femminile",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.5546,
-        "lng": 8.77724,
-        "city": "Castano Primo",
-        "address": "Castano Primo"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/SscLuFqv",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-EtMjAyNi0xMS0yOA",
-      "name": "TORNEO SEMILAMPO 28/11/2026 FAENZA",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 44.2853,
-        "lng": 11.883,
-        "city": "Faenza",
-        "address": "Faenza"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/nAPy9p9x",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-ZS0yMDI2LTExLTI4",
-      "name": "Op 14 Blitz D'autunno",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.6602,
-        "lng": 8.79348,
-        "city": "Gallarate",
-        "address": "Gallarate"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=479930",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-lLTIwMjYtMTEtMjg",
-      "name": "14° Lampo d'Autunno",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.6602,
-        "lng": 8.79348,
-        "city": "Gallarate",
-        "address": "Gallarate"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/CcLwvAPm",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-UtMjAyNi0xMS0yOA",
-      "name": "14° Lampo D’autunno",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.6602,
-        "lng": 8.79348,
-        "city": "Gallarate",
-        "address": "Gallarate"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://www.federscacchi.com/?id=14%C2%B0+LAMPO+D%E2%80%99AUTUNNO&2026-11-28&2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-lLTIwMjYtMTEtMjg",
-      "name": "Grand Prix semilampo Centurini 28 Novembre",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.9028,
-        "lng": 12.4964,
-        "city": "Ge",
-        "address": "Ge"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/ON4oF3oo",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-BLTIwMjYtMTEtMjg",
-      "name": "Rivivere Illica-VI Trofeo della Sabina",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.9028,
-        "lng": 12.4964,
-        "city": "ILLICA",
-        "address": "ILLICA"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/OSfCIF3d",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-by0yMDI2LTExLTI4",
-      "name": "Torneo amichevole a Lippo",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 44.5362,
-        "lng": 11.3031,
-        "city": "Lippo",
-        "address": "Lippo"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/eQzGooaX",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-by0yMDI2LTExLTI4",
-      "name": "1° Gens una Sumus 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.1156,
-        "lng": 13.3614,
-        "city": "Palermo",
-        "address": "Palermo"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/Za7MYE3I",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-YS0yMDI2LTExLTI4",
-      "name": "8° Rapid Fiera della Gallina di Polverara",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.3097,
-        "lng": 11.9501,
-        "city": "Polverara",
-        "address": "Polverara"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/Yk4jQT67",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-aS0yMDI2LTExLTI4",
-      "name": "“doble K” November",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 43.4036,
-        "lng": 13.5495,
-        "city": "Recanati",
-        "address": "Recanati"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/uW5qlz_4",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-hLTIwMjYtMTEtMjg",
-      "name": "Old Wild Chess III ed. | Primavalle Chess Club",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.9028,
-        "lng": 12.4964,
-        "city": "Roma",
-        "address": "Roma"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/2rQ7boCc",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-YS0yMDI2LTExLTI4",
-      "name": "Torneo Di Qualificazione Al Cig 2026 Di Novembre De La Fortezza",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.55,
-        "lng": 12.9837,
-        "city": "Sermoneta",
-        "address": "Sermoneta"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://www.federscacchi.com/?id=Torneo+di+qualificazione+al+CIG+2026+di+novembre+de+La+Fortezza&2026-11-28&2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-YS0yMDI2LTExLTI4",
-      "name": "CIG U18 - Sermoneta 28 Novembre 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.55,
-        "lng": 12.9837,
-        "city": "Sermoneta",
-        "address": "Sermoneta"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/WF4weq2l",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-hLTIwMjYtMTEtMjg",
-      "name": "Cig 2027 - La Fortezza U18",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.55,
-        "lng": 12.9837,
-        "city": "Sermoneta",
-        "address": "Sermoneta"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510419",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-hLTIwMjYtMTEtMjg",
-      "name": "Cig 2027 - La Fortezza U12",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.55,
-        "lng": 12.9837,
-        "city": "Sermoneta",
-        "address": "Sermoneta"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510420",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-hLTIwMjYtMTEtMjg",
-      "name": "Cig 2027 - La Fortezza U10",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.55,
-        "lng": 12.9837,
-        "city": "Sermoneta",
-        "address": "Sermoneta"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510421",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-8tMjAyNi0xMS0yOA",
-      "name": "Alfieri sabato 28.11.2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.0709,
-        "lng": 7.68434,
-        "city": "Torino",
-        "address": "Torino"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/V8VNDRsQ",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-ZS0yMDI2LTExLTI4",
-      "name": "We Trofeo Degli Scudi 2026 - C",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.614,
-        "lng": 9.37126,
-        "city": "Vimercate",
-        "address": "Vimercate"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=488606",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-hLTIwMjYtMTEtMjg",
-      "name": "Torneo Città Di Aosta 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.7348,
-        "lng": 7.31168,
-        "city": "Aosta",
-        "address": "Aosta"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://www.federscacchi.com/?id=Torneo+Citt%C3%A0+di+Aosta+2026&2026-11-28&2026-11-29",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-xLTIwMjYtMTEtMjg",
-      "name": "Torneo Scacchistico Città di Aosta 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.9028,
-        "lng": 12.4964,
-        "city": "Piazza Chanoux 1",
-        "address": "Piazza Chanoux 1"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/-d16PlRv",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-ZS0yMDI2LTExLTI4",
-      "name": "Open C 1600 - Ix Festival Internazionale Città Di",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.4877,
-        "lng": 9.29775,
-        "city": "Segrate",
-        "address": "Segrate"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1533555.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-ZS0yMDI2LTExLTI4",
-      "name": "Open B 1800 - Ix Festival Internazionale Città Di",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.4877,
-        "lng": 9.29775,
-        "city": "Segrate",
-        "address": "Segrate"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1533550.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "italy-vLTIwMjYtMTEtMjg",
-      "name": "36° Open del Sabato",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.0709,
-        "lng": 7.68434,
-        "city": "Torino",
-        "address": "Torino"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/xkLOCM45",
-      "date": "2026-11-28"
-    },
-    {
       "id": "italy-lLTIwMjYtMTEtMjk",
       "name": "Cig 2027 - Torneo Di Qualificazione Di Novembre Di Scacchi In Tour",
       "format": "Lent",
@@ -10896,7 +10226,7 @@
     },
     {
       "id": "italy-by0yMDI2LTExLTI5",
-      "name": "Ii Milano Nord Est Rapid",
+      "name": "II Milano Nord Est RAPID",
       "format": "Rapide",
       "eloBracket": "Toutes catégories",
       "location": {
@@ -10906,7 +10236,7 @@
         "address": "Milano"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://www.federscacchi.com/?id=II+Milano+Nord+Est+Rapid&2026-11-29&2026-11-29",
+      "homologationLink": "https://vesus.org/tournament/U7LuZE4H",
       "date": "2026-11-29"
     },
     {
@@ -11435,921 +10765,6 @@
       "date": "2026-11-30"
     },
     {
-      "id": "spain-EtMjAyNi0xMS0yOA",
-      "name": "XXXI SAN ANDRES AZKOITIA",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "España",
-        "address": "España"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.ajedreznd.com/?XXXI%20SAN%20ANDRES%20AZKOITIA%7Chttps://www.anaitasuna-kakute.com/sanandresazkoitia",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-hLTIwMjYtMTEtMjg",
-      "name": "Torneig infantil de tardor del Poble-sec",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "España",
-        "address": "España"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1538118.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-EtMjAyNi0xMS0yOA",
-      "name": "Campeonato de Asturias Individual",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "España",
-        "address": "España"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.ajedrezastur.es/calendar/?link=https://www.ajedrezastur.es/campeonato-de-asturias-individual/?instance_id=1792%23new_tab",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-sLTIwMjYtMTEtMjg",
-      "name": "SOCIAL RAPIDAS 2026 Grupo B",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Albal",
-        "address": "Albal"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/social-rapidas-2026-grupo-b",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-sLTIwMjYtMTEtMjg",
-      "name": "SOCIAL RAPIDAS 2026 Grupo A",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Albal",
-        "address": "Albal"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/social-rapidas-2026-grupo-a",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-gtMjAyNi0xMS0yOA",
-      "name": "Campeonato De Almeria Veteranos 2026 Supra-50 Y Supra-65",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 37.3898,
-        "lng": -2.14748,
-        "city": "Albox",
-        "address": "Albox"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510488",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-bi0yMDI2LTExLTI4",
-      "name": "Slowblitz Infantil Diagonal Alcorcón 28.11.2026",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.3468,
-        "lng": -3.82784,
-        "city": "Alcorcón",
-        "address": "Alcorcón"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ajedrezenmadrid.com/index.php/nueva_web/torneo/26112807",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-bi0yMDI2LTExLTI4",
-      "name": "II Slowblitz Infantil Diagonal Alcorcon",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.3468,
-        "lng": -3.82784,
-        "city": "Alcorcón",
-        "address": "Alcorcón"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/ii-slowblitz-infantil-diagonal-alcorcon",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-pLTIwMjYtMTEtMjg",
-      "name": "Torneo infantil de ajedrez San Andrés 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Almajano (Soria)",
-        "address": "Almajano (Soria)"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/torneo-infantil-de-ajedrez-san-andres-2026",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-UtMjAyNi0xMS0yOA",
-      "name": "CAMPEONATO INSULAR INFANTIL MASCULINO Y FEMENINO D",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 28.9595,
-        "lng": -13.5476,
-        "city": "Arrecife",
-        "address": "Arrecife"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1533834.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-ZS0yMDI2LTExLTI4",
-      "name": "CAMPEONATO INSULAR CADETE MASCULINO Y FEMENINO DE",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 28.9595,
-        "lng": -13.5476,
-        "city": "Arrecife",
-        "address": "Arrecife"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1540182.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-EtMjAyNi0xMS0yOA",
-      "name": "AEVUM Chess Avila Torneo De Blitz 2026",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.6564,
-        "lng": -4.70043,
-        "city": "Avila",
-        "address": "Avila"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=509375",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-YS0yMDI2LTExLTI4",
-      "name": "31. Torneo Fiestas de San Andrés - Azkoitia 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 43.1776,
-        "lng": -2.31092,
-        "city": "Azkoitia",
-        "address": "Azkoitia"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ajedrezenmadrid.com/index.php/nueva_web/torneo/26112800",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-EtMjAyNi0xMS0yOA",
-      "name": "31 San Andres - Azkoitia 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 43.1776,
-        "lng": -2.31092,
-        "city": "Azkoitia",
-        "address": "Azkoitia"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1356330.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-hLTIwMjYtMTEtMjg",
-      "name": "III TORNEIG SOLIDARI DONES I ESCACS",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.3879,
-        "lng": 2.16992,
-        "city": "Barcelona",
-        "address": "Barcelona"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1542034.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-0tMjAyNi0xMS0yOA",
-      "name": "XXIII Torneo Internacional Gran Hotel Bali Grupo B Aficionados",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.537,
-        "lng": -0.129077,
-        "city": "Benidorm",
-        "address": "Benidorm"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=485354",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-0tMjAyNi0xMS0yOA",
-      "name": "XXIII Torneo Internacional Gran Hotel Bali Grupo A",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.537,
-        "lng": -0.129077,
-        "city": "Benidorm",
-        "address": "Benidorm"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=485359",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-hLTIwMjYtMTEtMjg",
-      "name": "I Torneo De Ajedrez Rapido Escuela Ajedrizate ( Va",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 37.6057,
-        "lng": -0.991294,
-        "city": "Cartagena",
-        "address": "Cartagena"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1534152.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-YS0yMDI2LTExLTI4",
-      "name": "I Torneo De Ajedrez Rapido Escuela Ajedrizate",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 37.6057,
-        "lng": -0.991294,
-        "city": "Cartagena",
-        "address": "Cartagena"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=509878",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-zLTIwMjYtMTEtMjg",
-      "name": "7è Torneig d'Escacs Gregorio Sànchez",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Castellar Del Vallès",
-        "address": "Castellar Del Vallès"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://escacs.cat/index.php/component/fce?op=7&idTorneig=5809",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-ktMjAyNi0xMS0yOA",
-      "name": "VII EDICIO TORNEIG D'ESCACS GREGORIO SANCHEZ",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Castellar Del Valles (Barcelona)",
-        "address": "Castellar Del Valles (Barcelona)"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=488146",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-vLTIwMjYtMTEtMjg",
-      "name": "XXX TORNEO DE AJEDREZ CIUDAD DE LUCENA 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40,
-        "lng": -4,
-        "city": "Centro cÍvico del valle c/maestro gordillo",
-        "address": "Centro cÍvico del valle c/maestro gordillo"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1483218.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-jLTIwMjYtMTEtMjg",
-      "name": "Bidasoa Xake 2026 Jaialdia - Sub-16",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Centro Cívico Palmera-Montero Gunea, Leandro Aguirretxe, 1  Https://www.google.c",
-        "address": "Centro Cívico Palmera-Montero Gunea, Leandro Aguirretxe, 1  Https://www.google.c"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1533943.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-MtMjAyNi0xMS0yOA",
-      "name": "Bidasoa Xake 2026 Jaialdia - Sub-12 B",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Centro Cívico Palmera-Montero Gunea, Leandro Aguirretxe, 1  Https://www.google.c",
-        "address": "Centro Cívico Palmera-Montero Gunea, Leandro Aguirretxe, 1  Https://www.google.c"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1533945.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-MtMjAyNi0xMS0yOA",
-      "name": "Bidasoa Xake 2026 Jaialdia - Sub-12 A",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Centro Cívico Palmera-Montero Gunea, Leandro Aguirretxe, 1  Https://www.google.c",
-        "address": "Centro Cívico Palmera-Montero Gunea, Leandro Aguirretxe, 1  Https://www.google.c"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1533944.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-Yy0yMDI2LTExLTI4",
-      "name": "Bidasoa Xake 2026 Jaialdia - Debutantes",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Centro Cívico Palmera-Montero Gunea, Leandro Aguirretxe, 1  Https://www.google.c",
-        "address": "Centro Cívico Palmera-Montero Gunea, Leandro Aguirretxe, 1  Https://www.google.c"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1533946.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-YS0yMDI2LTExLTI4",
-      "name": "I ABIERTO SUB 1600 FADA LA ATALAYA",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 36.2781,
-        "lng": -6.08621,
-        "city": "Conil de la Frontera",
-        "address": "Conil de la Frontera"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/i-abierto-sub-1600-fada-la-atalaya",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-YS0yMDI2LTExLTI4",
-      "name": "I Torneo de Ajedrez Solidario Parkinson Cordoba",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 37.8882,
-        "lng": -4.77938,
-        "city": "Cordoba",
-        "address": "Cordoba"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/i-torneo-de-ajedrez-solidario-parkinson-cordoba",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-MtMjAyNi0xMS0yOA",
-      "name": "Torneo Ajedrez 2026 Sub18 - Junta Central Fallera",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40,
-        "lng": -4,
-        "city": "duque de gaeta - pobla de farnals",
-        "address": "duque de gaeta - pobla de farnals"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1517577.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-MtMjAyNi0xMS0yOA",
-      "name": "Torneo Ajedrez 2026 Sub14 - Junta Central Fallera",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40,
-        "lng": -4,
-        "city": "Falla Duque De Calabria - Pobla De Farnals",
-        "address": "Falla Duque De Calabria - Pobla De Farnals"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1517587.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-MtMjAyNi0xMS0yOA",
-      "name": "Torneo Ajedrez 2026 Sub10 - Junta Central Fallera",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40,
-        "lng": -4,
-        "city": "falla duque de calabria - pobla de farnals",
-        "address": "falla duque de calabria - pobla de farnals"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1493279.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-bC0yMDI2LTExLTI4",
-      "name": "XXXIV Torneo Sub-2400",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 43.4884,
-        "lng": -8.22251,
-        "city": "Ferrol",
-        "address": "Ferrol"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=489344",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-hLTIwMjYtMTEtMjg",
-      "name": "I Torneo De Ajedrez Circulo Lebrijano",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 36.9206,
-        "lng": -6.07641,
-        "city": "Lebrija",
-        "address": "Lebrija"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1537769.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-ZC0yMDI2LTExLTI4",
-      "name": "Torneo Infantil en Ajedrez con Cabeza 28.11.2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4167,
-        "lng": -3.70035,
-        "city": "Madrid",
-        "address": "Madrid"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ajedrezenmadrid.com/index.php/nueva_web/torneo/26112804",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-ZC0yMDI2LTExLTI4",
-      "name": "Torneo de Ajedrez en el Bar Pub&Chess 28.11.2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4167,
-        "lng": -3.70035,
-        "city": "Madrid",
-        "address": "Madrid"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ajedrezenmadrid.com/index.php/nueva_web/torneo/26112803",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-kLTIwMjYtMTEtMjg",
-      "name": "Torneo Circuito de los Sábados de La Didáctica 28.11.2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4167,
-        "lng": -3.70035,
-        "city": "Madrid",
-        "address": "Madrid"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ajedrezenmadrid.com/index.php/nueva_web/torneo/26112805",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-EtMjAyNi0xMS0yOA",
-      "name": "Campeonato Absoluto De Malaga 2027",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 36.7197,
-        "lng": -4.42002,
-        "city": "Malaga",
-        "address": "Malaga"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=511136",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-by0yMDI2LTExLTI4",
-      "name": "V Gran Prix de Carracido",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "O Porrino",
-        "address": "O Porrino"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/v-gran-prix-de-carracido",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-zLTIwMjYtMTEtMjg",
-      "name": "III Campionat de Parelles Mixtes Territorial de Girona 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Pendent Licitació",
-        "address": "Pendent Licitació"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://escacs.cat/index.php/component/fce?op=7&idTorneig=5674",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-MtMjAyNi0xMS0yOA",
-      "name": "Campionat Llampec Individual de la Territorial de Girona 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Pendent Licitació",
-        "address": "Pendent Licitació"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://escacs.cat/index.php/component/fce?op=7&idTorneig=5837",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-MtMjAyNi0xMS0yOA",
-      "name": "Campionat Escacs Actius per Edats de Girona 2026 - Sub8",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Pendent Licitació",
-        "address": "Pendent Licitació"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://escacs.cat/index.php/component/fce?op=7&idTorneig=5838",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-zLTIwMjYtMTEtMjg",
-      "name": "Campionat Escacs Actius per Edats de Girona 2026 - Sub14",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Pendent Licitació",
-        "address": "Pendent Licitació"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://escacs.cat/index.php/component/fce?op=7&idTorneig=5841",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-zLTIwMjYtMTEtMjg",
-      "name": "Campionat Escacs Actius per Edats de Girona 2026 - Sub12",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Pendent Licitació",
-        "address": "Pendent Licitació"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://escacs.cat/index.php/component/fce?op=7&idTorneig=5840",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-zLTIwMjYtMTEtMjg",
-      "name": "Campionat Escacs Actius per Edats de Girona 2026 - Sub10",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Pendent Licitació",
-        "address": "Pendent Licitació"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://escacs.cat/index.php/component/fce?op=7&idTorneig=5839",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-vLTIwMjYtMTEtMjg",
-      "name": "XVI TORNEO DE AJEDREZ JAQUE A LA BIBLIOTECA",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 42.7074,
-        "lng": 0.906069,
-        "city": "Pujo",
-        "address": "Pujo"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/xvi-torneo-de-ajedrez-jaque-a-la-biblioteca",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-EtMjAyNi0xMS0yOA",
-      "name": "I Torneo De Ajedrez Capileira",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Salón Municipal De Capileira",
-        "address": "Salón Municipal De Capileira"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1531968.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-YS0yMDI2LTExLTI4",
-      "name": "Torneo Infantil de Ajedrez Eborajedrez 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 39.9629,
-        "lng": -4.83045,
-        "city": "Talavera de la Reina",
-        "address": "Talavera de la Reina"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ajedrezenmadrid.com/index.php/nueva_web/torneo/26112806",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-cy0yMDI2LTExLTI4",
-      "name": "Maratón de Blitz Tiñosillos 2026",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "Tiñosillos",
-        "address": "Tiñosillos"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ajedrezenmadrid.com/index.php/nueva_web/torneo/26112802",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-cy0yMDI2LTExLTI4",
-      "name": "VI Open Blitz Tres Cantos",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.6007,
-        "lng": -3.70797,
-        "city": "Tres Cantos",
-        "address": "Tres Cantos"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/vi-open-blitz-tres-cantos",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-cy0yMDI2LTExLTI4",
-      "name": "6. Open Blitz Ciudad de Tres Cantos 2026",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.6007,
-        "lng": -3.70797,
-        "city": "Tres Cantos",
-        "address": "Tres Cantos"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ajedrezenmadrid.com/index.php/nueva_web/torneo/26112801",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-hLTIwMjYtMTEtMjg",
-      "name": "X Torneo de Ajedrez Escuadra María Inmaculada - Infantil",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.6152,
-        "lng": -1.11802,
-        "city": "Yecla",
-        "address": "Yecla"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/x-torneo-de-ajedrez-escuadra-maria-inmaculada-infantil",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-YS0yMDI2LTExLTI4",
-      "name": "X Torneo de Ajedrez Escuadra María Inmaculada",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.6152,
-        "lng": -1.11802,
-        "city": "Yecla",
-        "address": "Yecla"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/x-torneo-de-ajedrez-escuadra-maria-inmaculada",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-hLTIwMjYtMTEtMjg",
-      "name": "VI Festival Internacional \"Ruy Lopez\" De Zafra - Torneo C Blitz Nocturno",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.4294,
-        "lng": -6.41182,
-        "city": "Zafra",
-        "address": "Zafra"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=500982",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-hLTIwMjYtMTEtMjg",
-      "name": "VI Festival Int. Ruy López Blitz Nocturno",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.4294,
-        "lng": -6.41182,
-        "city": "Zafra",
-        "address": "Zafra"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/vi-festival-int-ruy-lopez-blitz-nocturno",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-4LTIwMjYtMTEtMjg",
-      "name": "Campeonato de Almería Veteranos 2026 Supra-50 y Supra-65",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 37.3898,
-        "lng": -2.14748,
-        "city": "Albox",
-        "address": "Albox"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/campeonato-de-almeria-veteranos-2026-supra-50-y-supra-65",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-wtMjAyNi0xMS0yOA",
-      "name": "34. Torneo de Clásicas sub 2400 - Ferrol 28.11.2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 43.4884,
-        "lng": -8.22251,
-        "city": "Ferrol",
-        "address": "Ferrol"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ajedrezenmadrid.com/index.php/nueva_web/torneo/26112808",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-0tMjAyNi0xMS0yOA",
-      "name": "XXIII Torneo Internacional Gran Hotel Bali Grupo B",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.537,
-        "lng": -0.129077,
-        "city": "Benidorm",
-        "address": "Benidorm"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1404735.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-tLTIwMjYtMTEtMjg",
-      "name": "XXIII Open Internacional De Ajedrez Gran Hotel Bali",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.537,
-        "lng": -0.129077,
-        "city": "Benidorm",
-        "address": "Benidorm"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://calendar.fide.com/calendar.php?id=15772",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-0tMjAyNi0xMS0yOA",
-      "name": "XXIII Gran Torneo Internacional Aficionados Grupo B 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.537,
-        "lng": -0.129077,
-        "city": "Benidorm",
-        "address": "Benidorm"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/xxiii-gran-torneo-internacional-aficionados-grupo-b-2026",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-0tMjAyNi0xMS0yOA",
-      "name": "Gran Hotel Bali Festival 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.537,
-        "lng": -0.129077,
-        "city": "Benidorm",
-        "address": "Benidorm"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://theweekinchess.com/chess-calendar/",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "spain-EtMjAyNi0xMS0yOA",
-      "name": "XXIII Open Internacional Gran Hotel Bali 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 47.2754,
-        "lng": 8.4897,
-        "city": "Gran Hotel Bali (benidorm)  Salón Terraza De Cristal  Floor/planta +1",
-        "address": "Gran Hotel Bali (benidorm)  Salón Terraza De Cristal  Floor/planta +1"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1411135.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
       "id": "spain-EtMjAyNi0xMS0yOQ",
       "name": "Campionat Absolut Individual De La Territorial De Barcelona 2026 Grup B Barcelones Rondas 8",
       "format": "Lent",
@@ -12710,66 +11125,6 @@
       "date": "2026-11-29"
     },
     {
-      "id": "belgium-stMjAyNi0xMS0yOA",
-      "name": "CEJB 2026 - Etape 3 U8",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.8361,
-        "lng": 4.38617,
-        "city": "Etterbeek",
-        "address": "Etterbeek"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510517",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "belgium-rLTIwMjYtMTEtMjg",
-      "name": "CEJB 2026 - Etape 3 U14",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.8361,
-        "lng": 4.38617,
-        "city": "Etterbeek",
-        "address": "Etterbeek"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510516",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "belgium-rLTIwMjYtMTEtMjg",
-      "name": "CEJB 2026 - Etape 3 U12",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.8361,
-        "lng": 4.38617,
-        "city": "Etterbeek",
-        "address": "Etterbeek"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510515",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "belgium-rLTIwMjYtMTEtMjg",
-      "name": "CEJB 2026 - Etape 3 U10",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.8361,
-        "lng": 4.38617,
-        "city": "Etterbeek",
-        "address": "Etterbeek"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510514",
-      "date": "2026-11-28"
-    },
-    {
       "id": "belgium-bi0yMDI2LTExLTI5",
       "name": "Clubkampioenschap 2027 Skilled Chezzmates Ronde 2",
       "format": "Lent",
@@ -12828,231 +11183,6 @@
       "hasPlayersList": false,
       "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=497556",
       "date": "2026-11-30"
-    },
-    {
-      "id": "germany-kLTIwMjYtMTEtMjg",
-      "name": "Westpfalz-Grand-Prix-Turnier Weilerbach",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 52.52,
-        "lng": 13.405,
-        "city": "Deutschland",
-        "address": "Deutschland"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "SCHA_westpfalz-grand-prix-turnier-weilerbach",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-QtMjAyNi0xMS0yOA",
-      "name": "Frankfurter Bezirks-Blitz-Einzelmeisterschaft 2026",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 52.52,
-        "lng": 13.405,
-        "city": "Deutschland",
-        "address": "Deutschland"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "SCHA_frankfurter-bezirks-blitz-einzelmeisterschaft-2026-2",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-4tMjAyNi0xMS0yOA",
-      "name": "ASVb-Blitzeinzelmeisterschaft 2026",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.7733,
-        "lng": 6.10211,
-        "city": "Aachen",
-        "address": "Aachen"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=504273",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-oLTIwMjYtMTEtMjg",
-      "name": "Oberfraenkische Blitz-Einzelmeisterschaft 2026-2027",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 49.9775,
-        "lng": 11.6165,
-        "city": "Bindlach",
-        "address": "Bindlach"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=504276",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-gtMjAyNi0xMS0yOA",
-      "name": "Oberfraenkische Blitz Einzelmeisterschaft 2026/202",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 49.9775,
-        "lng": 11.6165,
-        "city": "Bindlach",
-        "address": "Bindlach"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1506718.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-QtMjAyNi0xMS0yOA",
-      "name": "Bezirks-Blitz-Einzelmeisterschaft 2026 Schachbezirk Frankfurt",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.1109,
-        "lng": 8.68213,
-        "city": "Frankfurt",
-        "address": "Frankfurt"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=507506",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-Zy0yMDI2LTExLTI4",
-      "name": "1. ELO-Blitzturnier Magdeburger Open",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 52.1308,
-        "lng": 11.6289,
-        "city": "Magdeburg",
-        "address": "Magdeburg"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1517098.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-ei0yMDI2LTExLTI4",
-      "name": "Guten-Schnellschach-Turnier WS 2026-2027",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 49.9929,
-        "lng": 8.24725,
-        "city": "Mainz",
-        "address": "Mainz"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510431",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-ZS0yMDI2LTExLTI4",
-      "name": "Oberliga NRW 2026-2027 November 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 53.8379,
-        "lng": 10.7084,
-        "city": "Verschiedene",
-        "address": "Verschiedene"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=497873",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-UtMjAyNi0xMS0yOA",
-      "name": "2. Frauenbundesliga West 2026-2027 November",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 53.8379,
-        "lng": 10.7084,
-        "city": "Verschiedene",
-        "address": "Verschiedene"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=489260",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-UtMjAyNi0xMS0yOA",
-      "name": "2. Frauenbundesliga Sued 2026-2027 November",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 53.8379,
-        "lng": 10.7084,
-        "city": "Verschiedene",
-        "address": "Verschiedene"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=489256",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-ZS0yMDI2LTExLTI4",
-      "name": "2. Frauenbundesliga Ost 2026-2027 November",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 53.8379,
-        "lng": 10.7084,
-        "city": "Verschiedene",
-        "address": "Verschiedene"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=489252",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-lLTIwMjYtMTEtMjg",
-      "name": "1. Frauenbundesliga 2026-2027 November",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 53.8379,
-        "lng": 10.7084,
-        "city": "Verschiedene",
-        "address": "Verschiedene"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=489247",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-aC0yMDI2LTExLTI4",
-      "name": "Vogtländische Meisterschaften 2026 U12-U18",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.62,
-        "lng": 12.2989,
-        "city": "Reichenbach",
-        "address": "Reichenbach"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1492036.aspx?lan=0",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "germany-QtMjAyNi0xMS0yOA",
-      "name": "B Klasse Mittelschwaben",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 52.52,
-        "lng": 13.405,
-        "city": "Deutschland",
-        "address": "Deutschland"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1475074.aspx?lan=0",
-      "date": "2026-11-28"
     },
     {
       "id": "germany-ZC0yMDI2LTExLTI5",
