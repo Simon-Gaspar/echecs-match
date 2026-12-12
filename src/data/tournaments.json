@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-11T18:54:29.907Z",
+  "lastUpdate": "2026-12-12T17:33:19.253Z",
   "tournaments": [
     {
       "id": "74644",
@@ -28,7 +28,10 @@
         "city": "PARIS",
         "address": "PARIS"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 7,
+      "avgElo": 1480,
+      "topPlayerElo": 1598,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74645",
       "date": "2026-12-12",
       "isInternal": false
@@ -60,7 +63,8 @@
         "city": "PARIS",
         "address": "PARIS"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 32,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74385",
       "date": "2026-12-12",
       "isInternal": false
@@ -76,7 +80,10 @@
         "city": "PARIS",
         "address": "PARIS"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 40,
+      "avgElo": 1176,
+      "topPlayerElo": 1580,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74386",
       "date": "2026-12-12",
       "isInternal": false
@@ -92,7 +99,10 @@
         "city": "PARIS",
         "address": "PARIS"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 37,
+      "avgElo": 1164,
+      "topPlayerElo": 1580,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74387",
       "date": "2026-12-12",
       "isInternal": false
@@ -108,7 +118,10 @@
         "city": "PARIS",
         "address": "PARIS"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 34,
+      "avgElo": 1412,
+      "topPlayerElo": 1972,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74397",
       "date": "2026-12-12",
       "isInternal": false
@@ -124,7 +137,10 @@
         "city": "PARIS",
         "address": "PARIS"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 12,
+      "avgElo": 1521,
+      "topPlayerElo": 1771,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74398",
       "date": "2026-12-12",
       "isInternal": false
@@ -141,8 +157,8 @@
         "address": "LE LAMENTIN"
       },
       "hasPlayersList": true,
-      "registeredCount": 18,
-      "avgElo": 1390,
+      "registeredCount": 19,
+      "avgElo": 1385,
       "topPlayerElo": 1608,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74698",
       "date": "2026-12-12",
@@ -180,7 +196,7 @@
       },
       "hasPlayersList": true,
       "registeredCount": 15,
-      "avgElo": 1481,
+      "avgElo": 1494,
       "topPlayerElo": 1993,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74699",
       "date": "2026-12-12",
@@ -217,8 +233,8 @@
         "address": "LE LAMENTIN"
       },
       "hasPlayersList": true,
-      "registeredCount": 7,
-      "avgElo": 990,
+      "registeredCount": 8,
+      "avgElo": 1010,
       "topPlayerElo": 1140,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74695",
       "date": "2026-12-12",
@@ -236,8 +252,8 @@
         "address": "LE LAMENTIN"
       },
       "hasPlayersList": true,
-      "registeredCount": 22,
-      "avgElo": 1330,
+      "registeredCount": 27,
+      "avgElo": 1299,
       "topPlayerElo": 1583,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74696",
       "date": "2026-12-12",
@@ -271,8 +287,8 @@
         "address": "CAMBRAI"
       },
       "hasPlayersList": true,
-      "registeredCount": 60,
-      "avgElo": 1672,
+      "registeredCount": 62,
+      "avgElo": 1669,
       "topPlayerElo": 2093,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72754",
       "date": "2026-12-18",
@@ -290,9 +306,9 @@
         "address": "AGNEAUX"
       },
       "hasPlayersList": true,
-      "registeredCount": 14,
-      "avgElo": 1657,
-      "topPlayerElo": 1913,
+      "registeredCount": 19,
+      "avgElo": 1660,
+      "topPlayerElo": 1964,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74306",
       "date": "2026-12-19",
       "isInternal": false
@@ -347,8 +363,8 @@
         "address": "LIMERSHEIM"
       },
       "hasPlayersList": true,
-      "registeredCount": 49,
-      "avgElo": 1481,
+      "registeredCount": 52,
+      "avgElo": 1478,
       "topPlayerElo": 1668,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72600",
       "date": "2026-12-19",
@@ -492,7 +508,7 @@
       },
       "hasPlayersList": true,
       "registeredCount": 21,
-      "avgElo": 1791,
+      "avgElo": 1801,
       "topPlayerElo": 2199,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73828",
       "date": "2026-12-19",
@@ -511,8 +527,8 @@
       },
       "hasPlayersList": true,
       "registeredCount": 21,
-      "avgElo": 1532,
-      "topPlayerElo": 1605,
+      "avgElo": 1540,
+      "topPlayerElo": 1608,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73829",
       "date": "2026-12-19",
       "isInternal": false
@@ -529,9 +545,9 @@
         "address": "CHOLET"
       },
       "hasPlayersList": true,
-      "registeredCount": 8,
-      "avgElo": 1356,
-      "topPlayerElo": 1399,
+      "registeredCount": 9,
+      "avgElo": 1367,
+      "topPlayerElo": 1440,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73830",
       "date": "2026-12-19",
       "isInternal": false
@@ -580,8 +596,8 @@
         "address": "SUCE SUR ERDRE"
       },
       "hasPlayersList": true,
-      "registeredCount": 106,
-      "avgElo": 1721,
+      "registeredCount": 112,
+      "avgElo": 1722,
       "topPlayerElo": 2185,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73031",
       "date": "2026-12-19",
@@ -606,7 +622,7 @@
           "eloBracket": "Toutes catégories",
           "format": "Lent",
           "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73033",
-          "registeredCount": 60
+          "registeredCount": 66
         }
       ]
     },
@@ -622,8 +638,8 @@
         "address": "SUCE SUR ERDRE"
       },
       "hasPlayersList": true,
-      "registeredCount": 11,
-      "avgElo": 1339,
+      "registeredCount": 12,
+      "avgElo": 1336,
       "topPlayerElo": 1503,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73034",
       "date": "2026-12-19",
@@ -854,8 +870,8 @@
         "address": "BAYONNE"
       },
       "hasPlayersList": true,
-      "registeredCount": 38,
-      "avgElo": 1676,
+      "registeredCount": 50,
+      "avgElo": 1677,
       "topPlayerElo": 2383,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74355",
       "date": "2026-12-19",
@@ -1169,7 +1185,7 @@
         "address": "BOIS COLOMBES"
       },
       "hasPlayersList": true,
-      "registeredCount": 612,
+      "registeredCount": 622,
       "avgElo": 1832,
       "topPlayerElo": 2512,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72786",
@@ -1181,28 +1197,28 @@
           "eloBracket": "Toutes catégories",
           "format": "Lent",
           "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72786",
-          "registeredCount": 111
+          "registeredCount": 113
         },
         {
           "name": "23e Bois-Colombes Chess Master - Open B",
           "eloBracket": "Toutes catégories",
           "format": "Lent",
           "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72787",
-          "registeredCount": 162
+          "registeredCount": 165
         },
         {
           "name": "23e Bois-Colombes Chess Master - Open C",
           "eloBracket": "Toutes catégories",
           "format": "Lent",
           "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72788",
-          "registeredCount": 183
+          "registeredCount": 185
         },
         {
           "name": "23e Bois-Colombes Chess Master - Open D",
           "eloBracket": "Toutes catégories",
           "format": "Lent",
           "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72789",
-          "registeredCount": 156
+          "registeredCount": 159
         }
       ]
     },
@@ -1301,8 +1317,8 @@
         "address": "LE MANS"
       },
       "hasPlayersList": true,
-      "registeredCount": 75,
-      "avgElo": 1911,
+      "registeredCount": 77,
+      "avgElo": 1909,
       "topPlayerElo": 2342,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73456",
       "date": "2026-12-26",
@@ -1320,7 +1336,7 @@
         "address": "LE MANS"
       },
       "hasPlayersList": true,
-      "registeredCount": 93,
+      "registeredCount": 94,
       "avgElo": 1480,
       "topPlayerElo": 1766,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73455",
@@ -1448,8 +1464,8 @@
         "address": "CHASSENEUIL DU POITOU"
       },
       "hasPlayersList": true,
-      "registeredCount": 87,
-      "avgElo": 1750,
+      "registeredCount": 89,
+      "avgElo": 1745,
       "topPlayerElo": 2412,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72173",
       "date": "2026-12-26",
@@ -1499,8 +1515,8 @@
         "address": "GOUESNOU"
       },
       "hasPlayersList": true,
-      "registeredCount": 17,
-      "avgElo": 1663,
+      "registeredCount": 19,
+      "avgElo": 1666,
       "topPlayerElo": 2076,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74309",
       "date": "2026-12-27",
@@ -1614,8 +1630,8 @@
         "address": "ALTHEN DES PALUDS"
       },
       "hasPlayersList": true,
-      "registeredCount": 8,
-      "avgElo": 1785,
+      "registeredCount": 9,
+      "avgElo": 1775,
       "topPlayerElo": 1952,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72570",
       "date": "2026-12-28",
@@ -2673,7 +2689,7 @@
         "address": "CANNES"
       },
       "hasPlayersList": true,
-      "registeredCount": 177,
+      "registeredCount": 181,
       "avgElo": 1832,
       "topPlayerElo": 2087,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73475",
@@ -2692,7 +2708,7 @@
         "address": "CANNES"
       },
       "hasPlayersList": true,
-      "registeredCount": 110,
+      "registeredCount": 112,
       "avgElo": 1501,
       "topPlayerElo": 1692,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73476",
@@ -2794,8 +2810,8 @@
         "address": "CAPPELLE LA GRANDE"
       },
       "hasPlayersList": true,
-      "registeredCount": 127,
-      "avgElo": 1831,
+      "registeredCount": 131,
+      "avgElo": 1840,
       "topPlayerElo": 2531,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72177",
       "date": "2026-02-27",
@@ -4275,62 +4291,11 @@
         "address": "HAZEBROUCK"
       },
       "hasPlayersList": true,
-      "registeredCount": 19,
-      "avgElo": 1667,
+      "registeredCount": 23,
+      "avgElo": 1655,
       "topPlayerElo": 2097,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74503",
       "date": "2026-12-19",
-      "isInternal": false
-    },
-    {
-      "id": "74701",
-      "name": "3ème Rapide de Cannes 2026-2027",
-      "format": "Rapide",
-      "eloBracket": "1600-2000",
-      "location": {
-        "lat": 43.5528,
-        "lng": 7.0174,
-        "city": "CANNES",
-        "address": "CANNES"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74701",
-      "date": "2026-12-11",
-      "isInternal": false
-    },
-    {
-      "id": "72651",
-      "name": "599e Rapide Fide du Canal",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 48.8566,
-        "lng": 2.3522,
-        "city": "PARIS",
-        "address": "PARIS"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 23,
-      "avgElo": 1703,
-      "topPlayerElo": 2109,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72651",
-      "date": "2026-12-11",
-      "isInternal": false
-    },
-    {
-      "id": "74643",
-      "name": "25è Marathon de Blitz FIDE Interchess",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 48.8566,
-        "lng": 2.3522,
-        "city": "PARIS",
-        "address": "PARIS"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74643",
-      "date": "2026-12-11",
       "isInternal": false
     },
     {
@@ -4345,8 +4310,8 @@
         "address": "PIBRAC"
       },
       "hasPlayersList": true,
-      "registeredCount": 80,
-      "avgElo": 1418,
+      "registeredCount": 79,
+      "avgElo": 1406,
       "topPlayerElo": 1884,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74478",
       "date": "2026-12-12",
@@ -4364,9 +4329,9 @@
         "address": "EPINAY SUR SEINE"
       },
       "hasPlayersList": true,
-      "registeredCount": 150,
-      "avgElo": 1283,
-      "topPlayerElo": 1959,
+      "registeredCount": 168,
+      "avgElo": 1275,
+      "topPlayerElo": 1978,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74147",
       "date": "2026-12-12",
       "isInternal": false
@@ -4415,8 +4380,8 @@
         "address": "NANCY"
       },
       "hasPlayersList": true,
-      "registeredCount": 11,
-      "avgElo": 1753,
+      "registeredCount": 12,
+      "avgElo": 1669,
       "topPlayerElo": 2092,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74192",
       "date": "2026-12-12",
@@ -4433,7 +4398,10 @@
         "city": "L'ETANG SALE",
         "address": "L'ETANG SALE"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 16,
+      "avgElo": 1348,
+      "topPlayerElo": 1614,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74472",
       "date": "2026-12-12",
       "isInternal": true
@@ -4450,7 +4418,7 @@
         "address": "SAINTE SOULLE"
       },
       "hasPlayersList": true,
-      "registeredCount": 11,
+      "registeredCount": 12,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74527",
       "date": "2026-12-12",
       "isInternal": false
@@ -4486,8 +4454,8 @@
         "address": "SAINTE SOULLE"
       },
       "hasPlayersList": true,
-      "registeredCount": 16,
-      "avgElo": 1324,
+      "registeredCount": 17,
+      "avgElo": 1303,
       "topPlayerElo": 1677,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74536",
       "date": "2026-12-12",
@@ -4505,8 +4473,8 @@
         "address": "SAINTE SOULLE"
       },
       "hasPlayersList": true,
-      "registeredCount": 20,
-      "avgElo": 1354,
+      "registeredCount": 19,
+      "avgElo": 1368,
       "topPlayerElo": 1751,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74537",
       "date": "2026-12-12",
@@ -4542,7 +4510,10 @@
         "city": "BOURGOIN JALLIEU",
         "address": "BOURGOIN JALLIEU"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 38,
+      "avgElo": 1477,
+      "topPlayerElo": 1854,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74811",
       "date": "2026-12-12",
       "isInternal": false
@@ -4574,7 +4545,10 @@
         "city": "BORDEAUX",
         "address": "BORDEAUX"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 24,
+      "avgElo": 1554,
+      "topPlayerElo": 2242,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74516",
       "date": "2026-12-12",
       "isInternal": false
@@ -4591,9 +4565,9 @@
         "address": "TOULOUSE"
       },
       "hasPlayersList": true,
-      "registeredCount": 25,
-      "avgElo": 1611,
-      "topPlayerElo": 2004,
+      "registeredCount": 35,
+      "avgElo": 1608,
+      "topPlayerElo": 2199,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74685",
       "date": "2026-12-12",
       "isInternal": false
@@ -4658,9 +4632,9 @@
         "address": "PETIT BOURG"
       },
       "hasPlayersList": true,
-      "registeredCount": 82,
-      "avgElo": 1399,
-      "topPlayerElo": 1943,
+      "registeredCount": 86,
+      "avgElo": 1411,
+      "topPlayerElo": 2336,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74602",
       "date": "2026-12-13",
       "isInternal": false
@@ -4776,8 +4750,8 @@
         "address": "MARSEILLE"
       },
       "hasPlayersList": true,
-      "registeredCount": 86,
-      "avgElo": 1145,
+      "registeredCount": 89,
+      "avgElo": 1142,
       "topPlayerElo": 1627,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74625",
       "date": "2026-12-16",
@@ -5159,9 +5133,9 @@
         "address": "TRESSES"
       },
       "hasPlayersList": true,
-      "registeredCount": 23,
-      "avgElo": 1264,
-      "topPlayerElo": 1551,
+      "registeredCount": 27,
+      "avgElo": 1324,
+      "topPlayerElo": 2141,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74594",
       "date": "2026-12-19",
       "isInternal": true
@@ -5179,7 +5153,7 @@
       },
       "hasPlayersList": true,
       "registeredCount": 295,
-      "avgElo": 1286,
+      "avgElo": 1287,
       "topPlayerElo": 2138,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74330",
       "date": "2026-12-19",
@@ -5228,7 +5202,10 @@
         "city": "PONTOISE",
         "address": "PONTOISE"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 324,
+      "avgElo": 1042,
+      "topPlayerElo": 1598,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74672",
       "date": "2026-12-19",
       "isInternal": false
@@ -5261,8 +5238,8 @@
         "address": "MONTELIMAR"
       },
       "hasPlayersList": true,
-      "registeredCount": 18,
-      "avgElo": 1137,
+      "registeredCount": 20,
+      "avgElo": 1138,
       "topPlayerElo": 1506,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72862",
       "date": "2026-12-19",
@@ -5299,7 +5276,7 @@
         "address": "BISCHWILLER"
       },
       "hasPlayersList": true,
-      "registeredCount": 14,
+      "registeredCount": 15,
       "avgElo": 1299,
       "topPlayerElo": 1299,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74575",
@@ -5430,8 +5407,8 @@
         "address": "HYERES"
       },
       "hasPlayersList": true,
-      "registeredCount": 38,
-      "avgElo": 1131,
+      "registeredCount": 50,
+      "avgElo": 1121,
       "topPlayerElo": 1448,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73801",
       "date": "2026-12-19",
@@ -5468,8 +5445,8 @@
         "address": "SARCELLES"
       },
       "hasPlayersList": true,
-      "registeredCount": 105,
-      "avgElo": 1405,
+      "registeredCount": 120,
+      "avgElo": 1428,
       "topPlayerElo": 1975,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74530",
       "date": "2026-12-20",
@@ -5502,7 +5479,10 @@
         "city": "JOUY LE MOUTIER",
         "address": "JOUY LE MOUTIER"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 152,
+      "avgElo": 1085,
+      "topPlayerElo": 1818,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74525",
       "date": "2026-12-20",
       "isInternal": false
@@ -5768,8 +5748,8 @@
         "address": "GUICHEN"
       },
       "hasPlayersList": true,
-      "registeredCount": 28,
-      "avgElo": 1482,
+      "registeredCount": 33,
+      "avgElo": 1502,
       "topPlayerElo": 2349,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74488",
       "date": "2026-12-20",
@@ -5787,9 +5767,9 @@
         "address": "HENNEBONT"
       },
       "hasPlayersList": true,
-      "registeredCount": 32,
-      "avgElo": 1115,
-      "topPlayerElo": 1467,
+      "registeredCount": 39,
+      "avgElo": 1129,
+      "topPlayerElo": 1486,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73432",
       "date": "2026-12-20",
       "isInternal": false
@@ -5806,8 +5786,8 @@
         "address": "HENNEBONT"
       },
       "hasPlayersList": true,
-      "registeredCount": 61,
-      "avgElo": 1528,
+      "registeredCount": 70,
+      "avgElo": 1527,
       "topPlayerElo": 2343,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73472",
       "date": "2026-12-20",
@@ -5992,7 +5972,10 @@
         "city": "LE VESINET",
         "address": "LE VESINET"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 23,
+      "avgElo": 1642,
+      "topPlayerElo": 2284,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74724",
       "date": "2026-01-03",
       "isInternal": false
@@ -6810,8 +6793,8 @@
         "address": "DIJON"
       },
       "hasPlayersList": true,
-      "registeredCount": 16,
-      "avgElo": 1684,
+      "registeredCount": 17,
+      "avgElo": 1692,
       "topPlayerElo": 2011,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73247",
       "date": "2026-01-10",
@@ -6865,6 +6848,38 @@
       "avgElo": 1575,
       "topPlayerElo": 2041,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74204",
+      "date": "2026-01-10",
+      "isInternal": false
+    },
+    {
+      "id": "74990",
+      "name": "Grand Prix Arçonnay 2027 Tournoi A Honneur",
+      "format": "Rapide",
+      "eloBracket": "Toutes catégories",
+      "location": {
+        "lat": 48.3953018,
+        "lng": 0.0853037,
+        "city": "ARCONNAY",
+        "address": "ARCONNAY"
+      },
+      "hasPlayersList": false,
+      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74990",
+      "date": "2026-01-10",
+      "isInternal": false
+    },
+    {
+      "id": "74991",
+      "name": "Grand Prix Arçonnay 2027 Tournoi B Promotion",
+      "format": "Rapide",
+      "eloBracket": "Toutes catégories",
+      "location": {
+        "lat": 48.3953018,
+        "lng": 0.0853037,
+        "city": "ARCONNAY",
+        "address": "ARCONNAY"
+      },
+      "hasPlayersList": false,
+      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74991",
       "date": "2026-01-10",
       "isInternal": false
     },
@@ -7046,8 +7061,8 @@
         "address": "NIORT"
       },
       "hasPlayersList": true,
-      "registeredCount": 12,
-      "avgElo": 1412,
+      "registeredCount": 16,
+      "avgElo": 1406,
       "topPlayerElo": 1849,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74565",
       "date": "2026-01-16",
@@ -7065,8 +7080,8 @@
         "address": "NIORT"
       },
       "hasPlayersList": true,
-      "registeredCount": 19,
-      "avgElo": 1198,
+      "registeredCount": 20,
+      "avgElo": 1170,
       "topPlayerElo": 1590,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74564",
       "date": "2026-01-16",
@@ -7638,8 +7653,8 @@
         "address": "BORDEAUX"
       },
       "hasPlayersList": true,
-      "registeredCount": 69,
-      "avgElo": 1699,
+      "registeredCount": 72,
+      "avgElo": 1701,
       "topPlayerElo": 2588,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74553",
       "date": "2026-01-24",
@@ -7688,7 +7703,10 @@
         "city": "SAINT MALO",
         "address": "SAINT MALO"
       },
-      "hasPlayersList": false,
+      "hasPlayersList": true,
+      "registeredCount": 21,
+      "avgElo": 1469,
+      "topPlayerElo": 1810,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74738",
       "date": "2026-01-24",
       "isInternal": true
@@ -7721,8 +7739,8 @@
         "address": "LE PLESSIS ROBINSON"
       },
       "hasPlayersList": true,
-      "registeredCount": 29,
-      "avgElo": 1240,
+      "registeredCount": 35,
+      "avgElo": 1229,
       "topPlayerElo": 1774,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74720",
       "date": "2026-01-24",
@@ -8111,9 +8129,9 @@
         "address": "COLOMBES"
       },
       "hasPlayersList": true,
-      "registeredCount": 40,
-      "avgElo": 1256,
-      "topPlayerElo": 1651,
+      "registeredCount": 70,
+      "avgElo": 1253,
+      "topPlayerElo": 1694,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74719",
       "date": "2026-01-30",
       "isInternal": false
@@ -9103,8 +9121,8 @@
         "address": "LES HERBIERS"
       },
       "hasPlayersList": true,
-      "registeredCount": 7,
-      "avgElo": 1625,
+      "registeredCount": 9,
+      "avgElo": 1519,
       "topPlayerElo": 1731,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74731",
       "date": "2026-03-13",
@@ -10499,71 +10517,6 @@
       "isInternal": false
     },
     {
-      "id": "73356",
-      "name": "2ème soirée open blitz de Maisons-Laffitte 2026-2027",
-      "format": "Blitz",
-      "eloBracket": "1600-2000",
-      "location": {
-        "lat": 48.9461437,
-        "lng": 2.1450951,
-        "city": "MAISONS LAFFITTE",
-        "address": "MAISONS LAFFITTE"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73356",
-      "date": "2026-12-11",
-      "isInternal": false
-    },
-    {
-      "id": "74905",
-      "name": "3ème festival de Noël de Stanislas - tournoi de Blitz",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 48.6937223,
-        "lng": 6.1834097,
-        "city": "NANCY",
-        "address": "NANCY"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74905",
-      "date": "2026-12-11",
-      "isInternal": false
-    },
-    {
-      "id": "73821",
-      "name": "Blitz décembre 2026 de Vandoeuvre-Echecs",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 48.6599676,
-        "lng": 6.1724618,
-        "city": "VANDOEUVRE LES NANCY",
-        "address": "VANDOEUVRE LES NANCY"
-      },
-      "hasPlayersList": true,
-      "registeredCount": 2,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73821",
-      "date": "2026-12-11",
-      "isInternal": false
-    },
-    {
-      "id": "73745",
-      "name": "GP Blitz Academie FIDE France Culture-Echecs 2026-27 Etape 2",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 48.8709053,
-        "lng": 2.2255727,
-        "city": "SURESNES",
-        "address": "SURESNES"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73745",
-      "date": "2026-12-11",
-      "isInternal": false
-    },
-    {
       "id": "73579",
       "name": "8ème Blitz Fide de l'Echecs Club Montpellier",
       "format": "Blitz",
@@ -10575,8 +10528,8 @@
         "address": "MONTPELLIER"
       },
       "hasPlayersList": true,
-      "registeredCount": 39,
-      "avgElo": 1697,
+      "registeredCount": 52,
+      "avgElo": 1684,
       "topPlayerElo": 2593,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73579",
       "date": "2026-12-12",
@@ -10776,7 +10729,9 @@
         "address": "BORDEAUX"
       },
       "hasPlayersList": true,
-      "registeredCount": 2,
+      "registeredCount": 5,
+      "avgElo": 1523,
+      "topPlayerElo": 1706,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74803",
       "date": "2026-12-18",
       "isInternal": false
@@ -10828,9 +10783,9 @@
         "address": "CEBAZAT"
       },
       "hasPlayersList": true,
-      "registeredCount": 33,
-      "avgElo": 1210,
-      "topPlayerElo": 1552,
+      "registeredCount": 32,
+      "avgElo": 1398,
+      "topPlayerElo": 1740,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74554",
       "date": "2026-12-20",
       "isInternal": false
@@ -11011,8 +10966,8 @@
         "address": "MULHOUSE"
       },
       "hasPlayersList": true,
-      "registeredCount": 37,
-      "avgElo": 1712,
+      "registeredCount": 39,
+      "avgElo": 1711,
       "topPlayerElo": 2018,
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73424",
       "date": "2026-01-15",
@@ -11627,231 +11582,6 @@
       "homologationLink": "http://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73753",
       "date": "2026-08-27",
       "isInternal": false
-    },
-    {
-      "id": "italy-EtMjAyNi0xMi0xMQ",
-      "name": "Triplete Degli Scacchi 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.6566,
-        "lng": 9.12988,
-        "city": "Barlassina",
-        "address": "Barlassina"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/RGm12_qm",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-8tMjAyNi0xMi0xMQ",
-      "name": "5.lampo Decembrino",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.5663,
-        "lng": 8.86603,
-        "city": "Dairago",
-        "address": "Dairago"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/4nH-d83L",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-lLTIwMjYtMTItMTE",
-      "name": "Winter Blitz Gourmet Britpop",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 43.7687,
-        "lng": 11.2569,
-        "city": "Firenze",
-        "address": "Firenze"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/jI-n4r17",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-EtMjAyNi0xMi0xMQ",
-      "name": "Cp Modena 2026 - 13 Memorial Mario Viola",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 44.6471,
-        "lng": 10.9252,
-        "city": "Modena",
-        "address": "Modena"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=498569",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-ktMjAyNi0xMi0xMQ",
-      "name": "Op Settimanale Scacchi D'autunno Round 6",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.84,
-        "lng": 14.2525,
-        "city": "Napoli",
-        "address": "Napoli"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510302",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-vLTIwMjYtMTItMTE",
-      "name": "Torneo 103° Rapid Veloce Club Pinerolo - Torneo Ufficiale 12'+3''",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 44.8847,
-        "lng": 7.33086,
-        "city": "Pinerolo",
-        "address": "Pinerolo"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/F2LRMdjq",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-vLTIwMjYtMTItMTE",
-      "name": "Op 103 Rapid Veloce Club",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 44.8847,
-        "lng": 7.33086,
-        "city": "Pinerolo",
-        "address": "Pinerolo"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=488751",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-8tMjAyNi0xMi0xMQ",
-      "name": "103° Rapid Veloce Club",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 44.8847,
-        "lng": 7.33086,
-        "city": "Pinerolo",
-        "address": "Pinerolo"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://www.federscacchi.com/?id=103%C2%B0+Rapid+Veloce+Club&2026-12-11&2026-12-11",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-EtMjAyNi0xMi0xMQ",
-      "name": "Trofeo Remo Sayour (fa Parte Di Vii International Chess Festival Roma Città Aperta)",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.9028,
-        "lng": 12.4964,
-        "city": "Roma",
-        "address": "Roma"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://www.federscacchi.com/?id=Trofeo+Remo+Sayour+%28fa+parte+di+VII+International+Chess+Festival+Roma+Citt%C3%A0+Aperta%29&2026-12-11&2026-12-11",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-YS0yMDI2LTEyLTEx",
-      "name": "Roma Citta' Aperta 2026 Rapid",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.9028,
-        "lng": 12.4964,
-        "city": "Roma",
-        "address": "Roma"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1518184.aspx?lan=0",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-hLTIwMjYtMTItMTE",
-      "name": "Op 2 Rapid Trofeo Remo Sayour - Collaterale Al Fe 7 Roma Citta' Aperta",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.9028,
-        "lng": 12.4964,
-        "city": "Roma",
-        "address": "Roma"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=483101",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-hLTIwMjYtMTItMTE",
-      "name": "Meraviglie Natalizie Di Scacchi",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 41.4446,
-        "lng": 13.4052,
-        "city": "Vallecorsa",
-        "address": "Vallecorsa"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/6M9ccpMM",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-EtMjAyNi0xMi0xMQ",
-      "name": "Torneo Di Natale Univr",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 45.4384,
-        "lng": 10.9917,
-        "city": "Verona",
-        "address": "Verona"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/MqMxIcJ1",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-YS0yMDI2LTEyLTEx",
-      "name": "Cia 2027 - Campionato Provinciale Di Modena - Memorial Mario Viola",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 44.6471,
-        "lng": 10.9252,
-        "city": "Modena",
-        "address": "Modena"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://www.federscacchi.com/?id=CIA+2027+-+Campionato+provinciale+di+Modena+-+Memorial+Mario+Viola&2026-12-11&2026-12-13",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "italy-YS0yMDI2LTEyLTEx",
-      "name": "Torneo Rapid Di Natale 2026 - Santa Sabina",
-      "format": "Rapide",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 44.4071,
-        "lng": 8.93399,
-        "city": "Genova",
-        "address": "Genova"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/_LnSh0uJ",
-      "date": "2026-12-11"
     },
     {
       "id": "italy-MtMjAyNi0xMi0xMg",
@@ -12735,7 +12465,7 @@
         "address": "Napoli"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/nIr9kAB2",
+      "homologationLink": "https://www.federscacchi.com/?id=TORNEO+GIOVANILE+DI+SCACCHI+UNDER+18&2026-12-12&2026-12-13",
       "date": "2026-12-12"
     },
     {
@@ -12765,7 +12495,7 @@
         "address": "Ancona"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://www.federscacchi.com/?id=CIG+U18+DORICO+DICEMBRE&2026-12-13&2026-12-13",
+      "homologationLink": "https://vesus.org/tournament/SHh-Y46i",
       "date": "2026-12-13"
     },
     {
@@ -13845,7 +13575,7 @@
         "address": "Roma"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/OyU0-sFL",
+      "homologationLink": "https://chess-results.com/tnr1518185.aspx?lan=0",
       "date": "2026-12-13"
     },
     {
@@ -15210,7 +14940,7 @@
         "address": "Cesena"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://www.federscacchi.com/?id=Rapid+Natale+2026&2026-12-19&2026-12-19",
+      "homologationLink": "https://vesus.org/tournament/17Y8rpa8",
       "date": "2026-12-19"
     },
     {
@@ -15480,7 +15210,7 @@
         "address": "Offida"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/Bmf7ZVD1",
+      "homologationLink": "https://www.federscacchi.com/?id=Ultimo+matto+dell%27anno+2026&2026-12-19&2026-12-19",
       "date": "2026-12-19"
     },
     {
@@ -15705,7 +15435,7 @@
         "address": "Bergamo"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/kkt8SUlr",
+      "homologationLink": "https://www.federscacchi.com/?id=B%C3%A8rghem+Aan+Zee&2026-12-19&2026-12-20",
       "date": "2026-12-19"
     },
     {
@@ -17370,7 +17100,7 @@
         "address": "Piedimonte Matese"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/HyEPruaa",
+      "homologationLink": "https://www.federscacchi.com/?id=TORNEO+DI+FINE+ANNO&2026-12-26&2026-12-27",
       "date": "2026-12-26"
     },
     {
@@ -17385,7 +17115,7 @@
         "address": "Altamura"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/v2gSXOsN",
+      "homologationLink": "https://www.federscacchi.com/?id=XMAS+CHESS+BLITZ&2026-12-27&2026-12-27",
       "date": "2026-12-27"
     },
     {
@@ -17520,7 +17250,7 @@
         "address": "Corigliano-rossano"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://vesus.org/tournament/UZrJ7STV",
+      "homologationLink": "https://www.federscacchi.com/?id=3%C2%B0+Torneo+One-Day+CO-RO+%E2%80%93+Under+1800&2026-12-27&2026-12-27",
       "date": "2026-12-27"
     },
     {
@@ -18619,96 +18349,6 @@
       "date": "2026-12-31"
     },
     {
-      "id": "spain-YS0yMDI2LTEyLTEx",
-      "name": "XXXIII Torneo Ajedrez Navidad Archidona",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 37.0948,
-        "lng": -4.38754,
-        "city": "Archidona",
-        "address": "Archidona"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/xxxiii-torneo-ajedrez-navidad-archidona",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "spain-zLTIwMjYtMTItMTE",
-      "name": "V RANKING DE OTONO ISLA BONITA 2026 Rondas 6-7",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 28.6577,
-        "lng": -17.9122,
-        "city": "Los Llanos",
-        "address": "Los Llanos"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=508786",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "spain-EtMjAyNi0xMi0xMQ",
-      "name": "I TORNEO NAVIDAD ESCUELA AJEDREZ ORIHUELA",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 38.0792,
-        "lng": -0.944162,
-        "city": "Orihuela",
-        "address": "Orihuela"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/i-torneo-navidad-escuela-ajedrez-orihuela",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "spain-hLTIwMjYtMTItMTE",
-      "name": "III Abierto Internacional De Ajedrez Sub 2400 Ciudad De Utrera",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 37.1848,
-        "lng": -5.77951,
-        "city": "Utrera",
-        "address": "Utrera"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=478020",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "spain-EtMjAyNi0xMi0xMQ",
-      "name": "V torneo del Circuito Nocturno Tótem 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 40.4168,
-        "lng": -3.7038,
-        "city": "España",
-        "address": "España"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://www.ajedrezastur.es/?p=19628",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "spain-uLTIwMjYtMTItMTE",
-      "name": "Circuito Nocturno Totem 2026 - V Torneo",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 43.5453,
-        "lng": -5.66193,
-        "city": "Gijon",
-        "address": "Gijon"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://info64.org/circuito-nocturno-totem-2026-v-torneo",
-      "date": "2026-12-11"
-    },
-    {
       "id": "spain-hLTIwMjYtMTItMTI",
       "name": "XII TORNEIG D'ESCACS  LA MARATÓ  TV3",
       "format": "Lent",
@@ -18720,7 +18360,7 @@
         "address": "España"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1543067.aspx?lan=0",
+      "homologationLink": "https://chess-results.com/tnr1543062.aspx?lan=0",
       "date": "2026-12-12"
     },
     {
@@ -18960,7 +18600,7 @@
         "address": "C/ Sant Pau,12 - Al Casal Municipal, La Riera De Gaià"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1550261.aspx?lan=0",
+      "homologationLink": "https://chess-results.com/tnr1550262.aspx?lan=0",
       "date": "2026-12-12"
     },
     {
@@ -19710,7 +19350,7 @@
         "address": "Sitges"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1518827.aspx?lan=0",
+      "homologationLink": "https://chess-results.com/tnr1518831.aspx?lan=0",
       "date": "2026-12-12"
     },
     {
@@ -20040,7 +19680,7 @@
         "address": "Cocentaina"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=514687",
+      "homologationLink": "https://info64.org/16-torneo-internacional-de-ajedrez-de-cocentaina-2026-30-aniversario",
       "date": "2026-12-13"
     },
     {
@@ -21015,7 +20655,7 @@
         "address": "Santa Pola"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=492348",
+      "homologationLink": "https://info64.org/xii-open-internacional-villa-de-santa-pola",
       "date": "2026-12-19"
     },
     {
@@ -22770,7 +22410,7 @@
         "address": "Alcorcón"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://info64.org/iii-cerrado-de-navidad-diagonal-alcorcon-b",
+      "homologationLink": "https://chess-results.com/tnr1503428.aspx?lan=0",
       "date": "2026-12-26"
     },
     {
@@ -23250,7 +22890,7 @@
         "address": "Pozuelo De Alarcón"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=511675",
+      "homologationLink": "https://info64.org/xxii-torneo-internacional-de-navidad-de-ajedrez-de-pozuelo-de-alarcon",
       "date": "2026-12-27"
     },
     {
@@ -23295,7 +22935,7 @@
         "address": "Vilanova I La Geltrú"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=510479",
+      "homologationLink": "https://escacs.cat/index.php/component/fce?op=7&idTorneig=5847",
       "date": "2026-12-27"
     },
     {
@@ -23460,7 +23100,7 @@
         "address": "España"
       },
       "hasPlayersList": false,
-      "homologationLink": "http://www.ajedrezastur.es/calendar/?link=https://clubajedrezvaldesva.blogspot.com/?instance_id=1799%23new_tab",
+      "homologationLink": "https://www.ajedrezastur.es/?p=17753",
       "date": "2026-12-28"
     },
     {
@@ -23612,201 +23252,6 @@
       "hasPlayersList": false,
       "homologationLink": "https://chess-results.com/tnr1541087.aspx?lan=0",
       "date": "2026-12-31"
-    },
-    {
-      "id": "belgium-0LTIwMjYtMTItMTE",
-      "name": "Championnat EDC Rondes 5-6",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.8503,
-        "lng": 4.3517,
-        "city": "Chapelle-lez-herlaimeont",
-        "address": "Chapelle-lez-herlaimeont"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=503528",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-ZS0yMDI2LTEyLTEx",
-      "name": "VSL Clubkampioenschap 2026-2027 Round 1",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.9842,
-        "lng": 3.52704,
-        "city": "Deinze",
-        "address": "Deinze"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=513643",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-lLTIwMjYtMTItMTE",
-      "name": "Zwitsers Toernooi 2026-2027 Ronde 4",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 51.3465,
-        "lng": 3.28763,
-        "city": "Knokke",
-        "address": "Knokke"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=507317",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-ci0yMDI2LTEyLTEx",
-      "name": "Beker ChessLooks 2027 Ronde 3",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 51.1311,
-        "lng": 4.56965,
-        "city": "Lier",
-        "address": "Lier"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=514745",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-uLTIwMjYtMTItMTE",
-      "name": "20ste OMC Ronde 3",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.9798,
-        "lng": 5.70185,
-        "city": "Maasmechelen",
-        "address": "Maasmechelen"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=503985",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-4tMjAyNi0xMi0xMQ",
-      "name": "TSM Clubkampioenschap Ronde 9",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 51.0281,
-        "lng": 4.48035,
-        "city": "Mechelen",
-        "address": "Mechelen"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=499674",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-ItMjAyNi0xMi0xMQ",
-      "name": "Championnat Automne De Namur 2026 Ronde 7",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.4665,
-        "lng": 4.86619,
-        "city": "Namur",
-        "address": "Namur"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=496812",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-ZC0yMDI2LTEyLTEx",
-      "name": "Clubkampioenschap KOSK Round 5",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 51.2167,
-        "lng": 2.9,
-        "city": "Ostend",
-        "address": "Ostend"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=498791",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-4tMjAyNi0xMi0xMQ",
-      "name": "Quasar Circuit 2026-2027 Etape 1",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.4491,
-        "lng": 3.81838,
-        "city": "Saint-ghislain",
-        "address": "Saint-ghislain"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=506127",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-UtMjAyNi0xMi0xMQ",
-      "name": "Open Jean Laret Ronde 5",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.4491,
-        "lng": 4.61082,
-        "city": "Sambreville",
-        "address": "Sambreville"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=509356",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-SS0yMDI2LTEyLTEx",
-      "name": "La Coupe Tournaisienne 2026 Rounds 4-5",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 50.6056,
-        "lng": 3.38782,
-        "city": "TOURNAI",
-        "address": "TOURNAI"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=504385",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-cy0yMDI2LTEyLTEx",
-      "name": "Oost-Vlaamse Interclub 2026-2027 - Afdeling 2 Ronde 4",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 33.0816,
-        "lng": -96.7323,
-        "city": "Various",
-        "address": "Various"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=499157",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "belgium-cy0yMDI2LTEyLTEx",
-      "name": "Oost-Vlaamse Interclub 2026-2027 - Afdeling 1 Ronde 3",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 33.0816,
-        "lng": -96.7323,
-        "city": "Various",
-        "address": "Various"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=499148",
-      "date": "2026-12-11"
     },
     {
       "id": "belgium-UtMjAyNi0xMi0xMg",
@@ -24334,186 +23779,6 @@
       "date": "2026-12-27"
     },
     {
-      "id": "germany-kLTIwMjYtMTItMTE",
-      "name": "6.Blankeneser Blitz-Elo-Challenge",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 52.52,
-        "lng": 13.405,
-        "city": "Deutschland",
-        "address": "Deutschland"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "SCHA_6-blankeneser-blitz-elo-challenge",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-nLTIwMjYtMTItMTE",
-      "name": "6. Blankeneser Blitz-Elo-Challenge",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 53.5511,
-        "lng": 9.99368,
-        "city": "Hamburg",
-        "address": "Hamburg"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1553798.aspx?lan=0",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-tLTIwMjYtMTItMTE",
-      "name": "12. Neckarsulmer Blitz-Cup Dezember 2026",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 49.1911,
-        "lng": 9.22484,
-        "city": "Neckarsulm",
-        "address": "Neckarsulm"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=490699",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-ctMjAyNi0xMi0xMQ",
-      "name": "Muenchen Chess Happening 2026",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 48.3224,
-        "lng": 11.8464,
-        "city": "Oberding",
-        "address": "Oberding"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=489126",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-uLTIwMjYtMTItMTE",
-      "name": "Offene Solinger Blitz-Stadtmeisterschaft 2026",
-      "format": "Blitz",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 51.1704,
-        "lng": 7.05426,
-        "city": "Solingen",
-        "address": "Solingen"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=512957",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-4tMjAyNi0xMi0xMQ",
-      "name": "Chessence Premium Tournament No. 18 Group B",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 51.295,
-        "lng": 8.60806,
-        "city": "Willingen",
-        "address": "Willingen"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=496146",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-4tMjAyNi0xMi0xMQ",
-      "name": "Chessence Premium Tournament No. 18 Group A",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 51.295,
-        "lng": 8.60806,
-        "city": "Willingen",
-        "address": "Willingen"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=496145",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-uLTIwMjYtMTItMTE",
-      "name": "Chessence Masters Tournament No. 16",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 51.295,
-        "lng": 8.60806,
-        "city": "Willingen",
-        "address": "Willingen"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=496143",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-kLTIwMjYtMTItMTE",
-      "name": "MÜNCHEN CHESS HAPPENING",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 52.52,
-        "lng": 13.405,
-        "city": "Deutschland",
-        "address": "Deutschland"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/Kalender.aspx?lan=4&d8a1e347d056b3953543102348c320a4ea56f6a5%7CMÜNCHEN%20CHESS%20HAPPENING%7C2026-12-11",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-kLTIwMjYtMTItMTE",
-      "name": "23:59 15. Chessence Open",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 52.52,
-        "lng": 13.405,
-        "city": "Deutschland",
-        "address": "Deutschland"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "SCHA_15-chessence-open",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-kLTIwMjYtMTItMTE",
-      "name": "15. Chessence Open",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 52.52,
-        "lng": 13.405,
-        "city": "Deutschland",
-        "address": "Deutschland"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/Kalender.aspx?lan=4&turnier-anmeldung-5%7C15.%20Chessence%20Open%7C2026-12-11",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "germany-aC0yMDI2LTEyLTEx",
-      "name": "MÜNCHEN CHESS HAPPENING -2026GENERAL OPEN",
-      "format": "Lent",
-      "eloBracket": "Toutes catégories",
-      "location": {
-        "lat": 48.1366,
-        "lng": 11.5771,
-        "city": "Munich",
-        "address": "Munich"
-      },
-      "hasPlayersList": false,
-      "homologationLink": "https://www.worldchesscalendar.com/tournament/968810",
-      "date": "2026-12-11"
-    },
-    {
       "id": "germany-kLTIwMjYtMTItMTI",
       "name": "Münchener Problemschach-Kreis",
       "format": "Lent",
@@ -24945,7 +24210,7 @@
         "address": "Munchen"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://www.schachbund.de/turnierdetails/ccm-monatliches-blitzturnier-15-dezember-2026-3-2.html",
+      "homologationLink": "SCHA_ccm-monatliches-blitzturnier-15-dezember-2026-3-2",
       "date": "2026-12-15"
     },
     {
@@ -25185,7 +24450,7 @@
         "address": "Halle"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=456368",
+      "homologationLink": "https://www.worldchesscalendar.com/tournament/978899",
       "date": "2026-12-18"
     },
     {
@@ -25290,7 +24555,7 @@
         "address": "Deutschland"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/Kalender.aspx?lan=4&11510%7CSchnellschach%20Grand-Prix%202026%20Neustadt%7C2026-12-19",
+      "homologationLink": "ChessResults_11510",
       "date": "2026-12-19"
     },
     {
@@ -25305,7 +24570,7 @@
         "address": "Deutschland"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://www.schachbund.de/turnierdetails/quickstep-turnier-2026.html",
+      "homologationLink": "SCHA_quickstep-turnier-2026",
       "date": "2026-12-19"
     },
     {
@@ -25425,7 +24690,7 @@
         "address": "Kirchenlamitz"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1543129.aspx?lan=0",
+      "homologationLink": "https://ratings.fide.com/tournament_information.phtml?event=511974",
       "date": "2026-12-19"
     },
     {
@@ -26235,7 +25500,7 @@
         "address": "Deutschland"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/Kalender.aspx?lan=4&c109486fd3610c72c6fd982faf85056e845b4006%7CKrefelder%20Weihnachtsopen%202026%7C2026-12-27",
+      "homologationLink": "ChessResults_c109486fd3610c72c6fd982faf85056e845b4006",
       "date": "2026-12-27"
     },
     {
@@ -26250,7 +25515,7 @@
         "address": "Deutschland"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://www.schachbund.de/turnierdetails/krefelder-weihnachtsopen-202.html",
+      "homologationLink": "SCHA_krefelder-weihnachtsopen-202",
       "date": "2026-12-27"
     },
     {
@@ -26280,7 +25545,7 @@
         "address": "Deutschland"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://www.schachbund.de/turnierdetails/chessleaguemanager-open-2026.html",
+      "homologationLink": "SCHA_chessleaguemanager-open-2026",
       "date": "2026-12-27"
     },
     {
@@ -26385,7 +25650,7 @@
         "address": "Deutschland"
       },
       "hasPlayersList": false,
-      "homologationLink": "SCHA_11-frankenthaler-weihnachtsopen",
+      "homologationLink": "https://www.schachbund.de/turnierdetails/11-frankenthaler-weihnachtsopen.html",
       "date": "2026-12-27"
     },
     {
@@ -26415,7 +25680,7 @@
         "address": "Berlin"
       },
       "hasPlayersList": false,
-      "homologationLink": "SCHA_9-spandauer-weihnachtsopen-b-open",
+      "homologationLink": "https://www.schachbund.de/turnierdetails/9-spandauer-weihnachtsopen-b-open.html",
       "date": "2026-12-27"
     },
     {
@@ -26430,7 +25695,7 @@
         "address": "Berlin"
       },
       "hasPlayersList": false,
-      "homologationLink": "SCHA_9-spandauer-weihnachtsopen-a-open",
+      "homologationLink": "https://www.schachbund.de/turnierdetails/9-spandauer-weihnachtsopen-a-open.html",
       "date": "2026-12-27"
     },
     {
@@ -26685,7 +25950,7 @@
         "address": "Berlin"
       },
       "hasPlayersList": false,
-      "homologationLink": "https://chess-results.com/tnr1471331.aspx?lan=0",
+      "homologationLink": "https://www.schachbund.de/turnierdetails/spandauer-weihnachts-blitz-2026.html",
       "date": "2026-12-30"
     },
     {
